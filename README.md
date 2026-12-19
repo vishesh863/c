@@ -7,6 +7,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | Day | Program | Topic |
 |---|---|---|
 | 1 | [day01_reverse_number.c](day01_reverse_number.c) | Reverse a number |
+| 2 | [day02_prime_check.c](day02_prime_check.c) | Check whether a number is prime |
 
 ## How to run
 
