@@ -9,6 +9,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 1 | [day01_reverse_number.c](day01_reverse_number.c) | Reverse a number |
 | 2 | [day02_prime_check.c](day02_prime_check.c) | Check whether a number is prime |
 | 3 | [day03_fibonacci.c](day03_fibonacci.c) | Print the Fibonacci series |
+| 4 | [day04_armstrong_number.c](day04_armstrong_number.c) | Check for an Armstrong number |
 
 ## How to run
 
