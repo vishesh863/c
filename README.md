@@ -10,6 +10,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 2 | [day02_prime_check.c](day02_prime_check.c) | Check whether a number is prime |
 | 3 | [day03_fibonacci.c](day03_fibonacci.c) | Print the Fibonacci series |
 | 4 | [day04_armstrong_number.c](day04_armstrong_number.c) | Check for an Armstrong number |
+| 5 | [day05_bubble_sort.c](day05_bubble_sort.c) | Bubble sort |
 
 ## How to run
 
