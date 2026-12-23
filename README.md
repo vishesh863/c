@@ -11,6 +11,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 3 | [day03_fibonacci.c](day03_fibonacci.c) | Print the Fibonacci series |
 | 4 | [day04_armstrong_number.c](day04_armstrong_number.c) | Check for an Armstrong number |
 | 5 | [day05_bubble_sort.c](day05_bubble_sort.c) | Bubble sort |
+| 6 | [day06_binary_search.c](day06_binary_search.c) | Binary search |
 
 ## How to run
 
