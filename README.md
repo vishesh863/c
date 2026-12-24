@@ -12,6 +12,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 4 | [day04_armstrong_number.c](day04_armstrong_number.c) | Check for an Armstrong number |
 | 5 | [day05_bubble_sort.c](day05_bubble_sort.c) | Bubble sort |
 | 6 | [day06_binary_search.c](day06_binary_search.c) | Binary search |
+| 7 | [day07_count_vowels.c](day07_count_vowels.c) | Count vowels in a string |
 
 ## How to run
 
