@@ -13,6 +13,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 5 | [day05_bubble_sort.c](day05_bubble_sort.c) | Bubble sort |
 | 6 | [day06_binary_search.c](day06_binary_search.c) | Binary search |
 | 7 | [day07_count_vowels.c](day07_count_vowels.c) | Count vowels in a string |
+| 8 | [day08_palindrome_string.c](day08_palindrome_string.c) | Palindrome string |
 
 ## How to run
 
