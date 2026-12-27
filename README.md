@@ -15,6 +15,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 7 | [day07_count_vowels.c](day07_count_vowels.c) | Count vowels in a string |
 | 8 | [day08_palindrome_string.c](day08_palindrome_string.c) | Palindrome string |
 | 9 | [day09_factorial_recursion.c](day09_factorial_recursion.c) | Factorial recursion |
+| 10 | [day10_linear_search.c](day10_linear_search.c) | Linear search |
 
 ## How to run
 
