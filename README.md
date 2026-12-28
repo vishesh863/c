@@ -16,6 +16,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 8 | [day08_palindrome_string.c](day08_palindrome_string.c) | Palindrome string |
 | 9 | [day09_factorial_recursion.c](day09_factorial_recursion.c) | Factorial recursion |
 | 10 | [day10_linear_search.c](day10_linear_search.c) | Linear search |
+| 11 | [day11_gcd.c](day11_gcd.c) | GCD |
 
 ## How to run
 
