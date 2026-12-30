@@ -18,6 +18,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 10 | [day10_linear_search.c](day10_linear_search.c) | Linear search |
 | 11 | [day11_gcd.c](day11_gcd.c) | GCD |
 | 12 | [day12_matrix_transpose.c](day12_matrix_transpose.c) | Matrix transpose |
+| 13 | [day13_pyramid_pattern.c](day13_pyramid_pattern.c) | Pyramid pattern |
 
 ## How to run
 
