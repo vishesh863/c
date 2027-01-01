@@ -20,6 +20,7 @@ C language — daily C programming practice by Vishesh Jogi. One new C program e
 | 12 | [day12_matrix_transpose.c](day12_matrix_transpose.c) | Matrix transpose |
 | 13 | [day13_pyramid_pattern.c](day13_pyramid_pattern.c) | Pyramid pattern |
 | 14 | [day14_stack_array.c](day14_stack_array.c) | Stack using array |
+| 15 | [day15_queue_array.c](day15_queue_array.c) | Queue using array |
 
 ## How to run
 
